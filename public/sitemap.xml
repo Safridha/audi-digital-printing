@@ -4,9 +4,39 @@
 
   <url>
     <loc>https://2audiprinting.my.id/</loc>
-    <lastmod>2026-08-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://2audiprinting.my.id/produk/umbul-umbul</loc>
+  </url>
+  <url>
+    <loc>https://2audiprinting.my.id/produk/bendera</loc>
+  </url>
+  <url>
+    <loc>https://2audiprinting.my.id/produk/spanduk</loc>
+  </url>
+  <url>
+    <loc>https://2audiprinting.my.id/produk/mmt-indoor</loc>
+  </url>
+  <url>
+    <loc>https://2audiprinting.my.id/produk/mmt-outdoor</loc>
+  </url>
+  <url>
+    <loc>https://2audiprinting.my.id/produk/x-banner</loc>
+  </url>
+  <url>
+    <loc>https://2audiprinting.my.id/produk/roll-banner</loc>
+  </url>
+  <url>
+    <loc>https://2audiprinting.my.id/produk/stiker</loc>
+  </url>
+  <url>
+    <loc>https://2audiprinting.my.id/produk/lanyard</loc>
+  </url>
+  <url>
+    <loc>https://2audiprinting.my.id/produk/id-card</loc>
   </url>
 
 </urlset>

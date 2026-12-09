@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { products } from "../data/products";
 import { getProductOrderUrl } from "../utils/whatsapp";
@@ -11,6 +12,49 @@ export default function ProductDetail(){
   const product=products.find(
     item=>item.slug===slug
   );
+
+  useEffect(() => {
+    if (!product) return;
+
+    const title = `${product.title} | 2Audi Digital Printing`;
+    const description = `Informasi ${product.title} untuk kebutuhan ${product.category}, termasuk harga dan spesifikasi produk.`;
+    const canonicalUrl = `https://2audiprinting.my.id/produk/${product.slug}`;
+    const metadata = [
+      { selector: 'meta[name="description"]', attribute: "content", value: description },
+      { selector: 'meta[property="og:title"]', attribute: "content", value: title },
+      { selector: 'meta[property="og:description"]', attribute: "content", value: description },
+      { selector: 'meta[property="og:url"]', attribute: "content", value: canonicalUrl },
+      { selector: 'meta[name="twitter:title"]', attribute: "content", value: title },
+      { selector: 'meta[name="twitter:description"]', attribute: "content", value: description },
+      { selector: 'link[rel="canonical"]', attribute: "href", value: canonicalUrl },
+    ];
+    const previousTitle = document.title;
+    const previousMetadata = metadata.map(({ selector, attribute, value }) => {
+      const element = document.head.querySelector(selector);
+      return {
+        element,
+        attribute,
+        previousValue: element?.getAttribute(attribute) ?? null,
+        value,
+      };
+    });
+
+    document.title = title;
+    previousMetadata.forEach(({ element, attribute, value }) => {
+      element?.setAttribute(attribute, value);
+    });
+
+    return () => {
+      document.title = previousTitle;
+      previousMetadata.forEach(({ element, attribute, previousValue }) => {
+        if (previousValue === null) {
+          element?.removeAttribute(attribute);
+        } else {
+          element?.setAttribute(attribute, previousValue);
+        }
+      });
+    };
+  }, [product]);
 
 
   if(!product)
