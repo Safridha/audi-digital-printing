@@ -284,23 +284,6 @@ export default function OrderSteps(){
 
                   </div>
 
-                  <div className="mt-12 flex flex-col items-start justify-between gap-5 rounded-3xl bg-slate-900 px-6 py-7 text-white sm:flex-row sm:items-center sm:px-10 sm:py-8">
-                    <div>
-                      <p className="text-xl font-bold sm:text-2xl">Siap mulai cetak?</p>
-                      <p className="mt-1 text-sm leading-6 text-slate-300">
-                        Ceritakan kebutuhan Anda, kami bantu pilih produk dan spesifikasinya.
-                      </p>
-                    </div>
-                    <a
-                      href="https://wa.me/6282241823895"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-500"
-                    >
-                      Hubungi kami <ArrowUpRight size={17} />
-                    </a>
-                  </div>
-
                 </div>
 
               );
@@ -314,6 +297,22 @@ export default function OrderSteps(){
 
         </div>
 
+        <div className="mt-10 flex flex-col items-start justify-between gap-5 rounded-3xl bg-slate-900 px-6 py-7 text-white sm:flex-row sm:items-center sm:px-10 sm:py-8">
+          <div>
+            <p className="text-xl font-bold sm:text-2xl">Siap mulai cetak?</p>
+            <p className="mt-1 text-sm leading-6 text-slate-300">
+              Ceritakan kebutuhan Anda, kami bantu pilih produk dan spesifikasinya.
+            </p>
+          </div>
+          <a
+            href="https://wa.me/6282241823895"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-500"
+          >
+            Hubungi kami <ArrowUpRight size={17} />
+          </a>
+        </div>
 
 
 
