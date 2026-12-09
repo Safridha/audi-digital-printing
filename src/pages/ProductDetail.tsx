@@ -265,6 +265,9 @@ export default function ProductDetail(){
                   text-blue-600
                   transition
                   hover:bg-blue-50
+                  focus-visible:outline-2
+                  focus-visible:outline-offset-2
+                  focus-visible:outline-blue-700
                 "
               >
                 ← Kembali
@@ -288,6 +291,9 @@ export default function ProductDetail(){
                   text-white
                   transition
                   hover:bg-blue-700
+                  focus-visible:outline-2
+                  focus-visible:outline-offset-2
+                  focus-visible:outline-blue-700
                 "
               >
                 Pesan WhatsApp

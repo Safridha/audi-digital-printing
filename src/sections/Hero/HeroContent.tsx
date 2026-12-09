@@ -53,7 +53,7 @@ export default function HeroContent() {
       <p
         className="
           mx-auto
-          mt-6
+          mt-5
           max-w-lg
           text-base
           leading-7
@@ -69,7 +69,7 @@ export default function HeroContent() {
 
       <div
         className="
-          mt-8
+          mt-7
           flex
           flex-col
           justify-center
@@ -94,7 +94,7 @@ export default function HeroContent() {
           variant="outline"
           href="#services"
         >
-          Lihat Produk
+          Lihat harga &amp; spesifikasi
           <ArrowUpRight className="ml-1" size={16} />
         </Button>
 

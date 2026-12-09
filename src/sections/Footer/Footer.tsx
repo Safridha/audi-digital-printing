@@ -8,7 +8,9 @@ export default function Footer() {
         scroll-mt-24
         bg-slate-900
         py-14
+        pb-32
         text-white
+        md:pb-14
       "
     >
       <div

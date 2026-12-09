@@ -171,6 +171,9 @@ export default function Services() {
               <div
                 key={item.slug}
                 className="
+                  flex
+                  h-full
+                  flex-col
                   overflow-hidden
                   rounded-2xl
                   bg-white
@@ -193,8 +196,13 @@ export default function Services() {
                 <Link
                   to={`/produk/${item.slug}`}
                   className="
-                    block
+                    flex
+                    flex-1
+                    flex-col
                     group
+                    focus-visible:outline-2
+                    focus-visible:outline-offset-2
+                    focus-visible:outline-blue-700
                   "
                 >
 
@@ -241,6 +249,9 @@ export default function Services() {
                   <div
                     className="
                       p-3
+                      flex
+                      flex-1
+                      flex-col
                       sm:p-4
                     "
                   >
@@ -249,6 +260,7 @@ export default function Services() {
                     <h3
                       className="
                         min-h-10
+                        line-clamp-2
                         text-xs
                         font-bold
                         text-slate-900
@@ -272,13 +284,22 @@ export default function Services() {
                       {item.price}
                     </p>
 
-
+                    <div className="mt-3 min-h-[3.5rem] space-y-1 border-t border-slate-100 pt-2 text-[11px] leading-4 text-slate-600 sm:text-xs">
+                      <p className="line-clamp-2">
+                        <span className="font-semibold text-slate-700">Ukuran:</span>{" "}
+                        {item.detail.ukuran}
+                      </p>
+                      <p className="line-clamp-2">
+                        <span className="font-semibold text-slate-700">Bahan:</span>{" "}
+                        {item.detail.bahan}
+                      </p>
+                    </div>
 
                     {/* DETAIL BUTTON */}
 
                     <div
                       className="
-                        mt-3
+                        mt-auto
                         rounded-xl
                         bg-blue-600
                         py-2
@@ -290,7 +311,7 @@ export default function Services() {
                         group-hover:bg-blue-700
                       "
                     >
-                      Detail
+                      Lihat detail
                     </div>
 
 
@@ -320,6 +341,7 @@ export default function Services() {
                     href={getProductOrderUrl(item)}
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label={`Pesan ${item.title} via WhatsApp`}
                     className="
                       block
                       rounded-xl
@@ -332,9 +354,12 @@ export default function Services() {
                       text-blue-600
                       transition
                       hover:bg-blue-50
+                      focus-visible:outline-2
+                      focus-visible:outline-offset-2
+                      focus-visible:outline-blue-700
                     "
                   >
-                    Pesan
+                    Pesan via WA
                   </a>
 
 

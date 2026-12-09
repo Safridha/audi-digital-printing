@@ -94,11 +94,21 @@ export default function HeroImageSlider(){
                   src={img}
 
                   alt="2Audi Digital Printing"
+                  role="button"
+                  tabIndex={0}
+                  aria-pressed={zoom}
+                  aria-label={zoom ? "Kembalikan ukuran visual" : "Perbesar visual"}
                   loading={index === 0 ? "eager" : "lazy"}
                   fetchPriority={index === 0 ? "high" : "auto"}
                   decoding="async"
 
                   onClick={()=>setZoom(!zoom)}
+                  onKeyDown={(event) => {
+                    if (event.key === "Enter" || event.key === " ") {
+                      event.preventDefault();
+                      setZoom(!zoom);
+                    }
+                  }}
 
                   className={`
                     block
@@ -109,6 +119,9 @@ export default function HeroImageSlider(){
                     object-cover
                     transition
                     duration-500
+                    focus-visible:outline-2
+                    focus-visible:outline-offset-2
+                    focus-visible:outline-blue-700
 
                     ${
                       zoom

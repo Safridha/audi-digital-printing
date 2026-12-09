@@ -33,6 +33,9 @@ export default function Button({
     font-semibold
     transition
     duration-300
+    focus-visible:outline-2
+    focus-visible:outline-offset-2
+    focus-visible:outline-blue-700
     sm:px-6
     sm:text-base
     ${styles[variant]}
@@ -44,6 +47,7 @@ export default function Button({
       <a
         href={href}
         target={target}
+        rel={target === "_blank" ? "noopener noreferrer" : undefined}
         className={className}
       >
         {children}
