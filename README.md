@@ -1,75 +1,37 @@
-# React + TypeScript + Vite
+# 2Audi Digital Printing
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Sanity Studio setup
 
-Currently, two official plugins are available:
+The Sanity Studio is scaffolded separately from the Vite website. The website
+continues to use its existing local data; adding content to Sanity does not
+change the production frontend.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+1. Create a Sanity account/project at <https://www.sanity.io/manage> and create
+   a dataset for it (for example, `production`).
+2. Copy `.env.example` to `.env`. Set `SANITY_STUDIO_PROJECT_ID` to the new
+   project's ID and `SANITY_STUDIO_DATASET` to the dataset name. `.env` is
+   ignored by Git; do not put API tokens or secrets in it or commit it.
+3. From the project root, run `npx sanity login`, then `npm run studio`.
+   Open <http://localhost:3333> to edit Product and Hero banner documents.
+4. Enter or import the product and banner content in the Studio. Existing
+   website content is not automatically copied to Sanity.
 
-## React Compiler
+The Studio schema follows the current product data (`detail`, `specifications`,
+and `benefits` included). Hero banners have image, alt text, order, and active
+fields; the current image slider does not use per-banner heading fields.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Before owners can edit content used by the live website, the Sanity project and
+dataset must exist, Studio access must be configured, and the frontend still
+needs a separate integration to query published Sanity documents instead of
+the current local data. The Studio also needs deployment (for example, run
+`npx sanity deploy` after choosing/configuring its hostname) before it is
+available to editors online. No live frontend connection or deployment is
+configured by this scaffold.
 
-## Expanding the ESLint configuration
+## Development commands
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+- `npm run dev` — Vite website
+- `npm run build` — website type-check and production build
+- `npm run lint` — ESLint
+- `npm run studio` — local Sanity Studio (requires both `.env` settings)
+- `npm run studio:build` — build the Studio
