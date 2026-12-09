@@ -16,8 +16,9 @@ export default function Services() {
         from-white
         via-blue-50/40
         to-white
-        py-12
-        lg:py-16
+        py-16
+        sm:py-20
+        lg:py-24
       "
     >
 
@@ -83,7 +84,7 @@ export default function Services() {
         <div
           className="
             mx-auto
-            max-w-5xl
+            max-w-3xl
             text-center
           "
         >
@@ -105,8 +106,8 @@ export default function Services() {
           <h2
             className="
               mt-3
-              whitespace-nowrap
               text-3xl
+              leading-tight
               font-extrabold
               text-slate-900
               md:text-4xl
@@ -125,8 +126,11 @@ export default function Services() {
 
           <p
             className="
-              mt-3
+              mx-auto
+              mt-4
+              max-w-xl
               text-sm
+              leading-6
               text-slate-600
             "
           >
@@ -146,12 +150,14 @@ export default function Services() {
 
         <div
           className="
-            mt-8
+            mt-10
             grid
             grid-cols-2
-            gap-5
+            gap-3
+            sm:gap-5
             sm:grid-cols-3
-            lg:grid-cols-5
+            lg:grid-cols-4
+            xl:grid-cols-5
           "
         >
 
@@ -165,13 +171,16 @@ export default function Services() {
                 key={item.slug}
                 className="
                   overflow-hidden
-                  rounded-3xl
+                  rounded-2xl
                   bg-white
-                  shadow-[0_10px_35px_rgba(0,0,0,0.08)]
+                  ring-1
+                  ring-slate-200/80
+                  shadow-sm
                   transition-all
                   duration-300
-                  hover:-translate-y-2
-                  hover:shadow-[0_20px_45px_rgba(37,99,235,0.15)]
+                  hover:-translate-y-1
+                  hover:shadow-xl
+                  hover:shadow-blue-900/10
                 "
               >
 
@@ -195,12 +204,13 @@ export default function Services() {
                   <div
                     className="
                       flex
-                      h-44
+                      h-36
                       items-center
                       justify-center
                       overflow-hidden
-                      bg-white
-                      p-3
+                      bg-slate-50
+                      p-4
+                      sm:h-44
                     "
                   >
 
@@ -227,17 +237,19 @@ export default function Services() {
 
                   <div
                     className="
-                      p-4
+                      p-3
+                      sm:p-4
                     "
                   >
 
 
                     <h3
                       className="
-                        min-h-[40px]
-                        text-sm
+                        min-h-10
+                        text-xs
                         font-bold
                         text-slate-900
+                        sm:text-sm
                       "
                     >
                       {item.title}
@@ -247,10 +259,11 @@ export default function Services() {
 
                     <p
                       className="
-                        mt-2
+                        mt-1
                         text-xs
                         font-bold
                         text-blue-600
+                        sm:mt-2
                       "
                     >
                       {item.price}
@@ -262,7 +275,7 @@ export default function Services() {
 
                     <div
                       className="
-                        mt-4
+                        mt-3
                         rounded-xl
                         bg-blue-600
                         py-2
@@ -294,7 +307,8 @@ export default function Services() {
 
                 <div
                   className="
-                    px-4
+                      px-3
+                      sm:px-4
                     pb-4
                   "
                 >

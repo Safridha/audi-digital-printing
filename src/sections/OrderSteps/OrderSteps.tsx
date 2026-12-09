@@ -1,4 +1,5 @@
 import {
+  ArrowUpRight,
   MessageCircle,
   Palette,
   Printer,
@@ -52,7 +53,8 @@ export default function OrderSteps(){
         from-white
         via-blue-50/40
         to-white
-        py-10
+        py-16
+        sm:py-20
       "
     >
 
@@ -94,7 +96,7 @@ export default function OrderSteps(){
 
         <div
           className="
-            mb-8
+            mb-10
             text-center
           "
         >
@@ -156,7 +158,7 @@ export default function OrderSteps(){
           className="
             relative
             grid
-            gap-6
+            gap-4
             md:grid-cols-4
           "
         >
@@ -198,8 +200,16 @@ export default function OrderSteps(){
                     flex
                     items-center
                     gap-4
+                    rounded-2xl
+                    border
+                    border-slate-100
+                    bg-white/90
+                    p-4
+                    shadow-sm
                     md:flex-col
                     md:text-center
+                    md:gap-3
+                    md:p-6
                   "
                 >
 
@@ -274,8 +284,22 @@ export default function OrderSteps(){
 
                   </div>
 
-
-
+                  <div className="mt-12 flex flex-col items-start justify-between gap-5 rounded-3xl bg-slate-900 px-6 py-7 text-white sm:flex-row sm:items-center sm:px-10 sm:py-8">
+                    <div>
+                      <p className="text-xl font-bold sm:text-2xl">Siap mulai cetak?</p>
+                      <p className="mt-1 text-sm leading-6 text-slate-300">
+                        Ceritakan kebutuhan Anda, kami bantu pilih produk dan spesifikasinya.
+                      </p>
+                    </div>
+                    <a
+                      href="https://wa.me/6282241823895"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-blue-600 px-5 py-3 text-sm font-semibold text-white transition hover:bg-blue-500"
+                    >
+                      Hubungi kami <ArrowUpRight size={17} />
+                    </a>
+                  </div>
 
                 </div>
 

@@ -146,7 +146,7 @@ absolute
 left-1/2
 hidden
 -translate-x-1/2
-md:block
+xl:block
 "
 >
 
@@ -239,8 +239,8 @@ className="
 ml-auto
 hidden
 items-center
-gap-7
-md:flex
+gap-4
+lg:flex
 "
 >
 
@@ -277,6 +277,8 @@ hover:text-blue-600
 
 <button
 onClick={()=>setOpenMenu(!openMenu)}
+aria-label={openMenu ? "Tutup menu" : "Buka menu"}
+aria-expanded={openMenu}
 className="
 ml-auto
 flex
@@ -289,7 +291,7 @@ border
 border-slate-200
 text-xl
 text-slate-700
-md:hidden
+lg:hidden
 "
 >
 
@@ -324,7 +326,7 @@ bg-white
 border-b
 transition-all
 duration-300
-md:hidden
+lg:hidden
 
 ${
 openMenu

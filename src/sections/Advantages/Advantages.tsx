@@ -48,8 +48,8 @@ export default function Advantages() {
         relative
         overflow-hidden
         bg-white
-        py-10
-        lg:py-12
+        py-16
+        sm:py-20
       "
     >
 
@@ -139,11 +139,11 @@ export default function Advantages() {
 
         <div
           className="
-            mt-8
+            mt-10
             grid
             grid-cols-2
-            gap-x-4
-            gap-y-5
+            gap-3
+            sm:gap-4
             md:grid-cols-5
           "
         >
@@ -161,20 +161,28 @@ export default function Advantages() {
                 key={item.text}
                 className="
                   flex
+                  min-h-24
                   items-center
                   gap-3
+                  rounded-2xl
+                  border
+                  border-slate-100
+                  bg-white/80
+                  p-3
+                  shadow-sm
+                  sm:p-4
                 "
               >
 
                 <div
                   className="
                     flex
-                    h-9
-                    w-9
+                    h-10
+                    w-10
                     shrink-0
                     items-center
                     justify-center
-                    rounded-full
+                    rounded-xl
                     bg-blue-50
                     text-blue-600
                   "
@@ -192,6 +200,7 @@ export default function Advantages() {
                     font-medium
                     leading-5
                     text-slate-700
+                    sm:text-sm
                   "
                 >
                   {item.text}
