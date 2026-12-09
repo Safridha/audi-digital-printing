@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { products } from "../../data/products";
+import { getProductOrderUrl } from "../../utils/whatsapp";
 
 
 export default function Services() {
@@ -217,6 +218,8 @@ export default function Services() {
                     <img
                       src={item.image}
                       alt={item.title}
+                      loading="lazy"
+                      decoding="async"
                       className="
                         h-full
                         w-full
@@ -314,7 +317,7 @@ export default function Services() {
                 >
 
                   <a
-                    href={`https://wa.me/6282241823895?text=Halo%202Audi,%20saya%20ingin%20pesan%20${item.title}`}
+                    href={getProductOrderUrl(item)}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="

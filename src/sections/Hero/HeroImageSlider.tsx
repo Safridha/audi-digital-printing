@@ -94,6 +94,9 @@ export default function HeroImageSlider(){
                   src={img}
 
                   alt="2Audi Digital Printing"
+                  loading={index === 0 ? "eager" : "lazy"}
+                  fetchPriority={index === 0 ? "high" : "auto"}
+                  decoding="async"
 
                   onClick={()=>setZoom(!zoom)}
 

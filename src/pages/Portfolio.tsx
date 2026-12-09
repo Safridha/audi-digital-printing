@@ -155,6 +155,9 @@ hover:shadow-xl transition
 <img
 
 src={spanduk}
+loading="lazy"
+decoding="async"
+alt="Contoh hasil cetak spanduk"
 
 className="
 aspect-video
@@ -219,6 +222,8 @@ relative aspect-video bg-black
 src={prosesCetak1}
 
 muted
+preload="none"
+poster={spanduk}
 
 className="
 h-full w-full object-cover
@@ -381,6 +386,8 @@ text-white
 <img
 
 src={portfolioImages[activeImage]}
+decoding="async"
+alt="Hasil cetak 2Audi Digital Printing"
 
 className="
 max-h-[70vh]
@@ -499,6 +506,7 @@ onClick={(e)=>e.stopPropagation()}
 src={portfolioVideos[activeVideo]}
 
 controls
+preload="metadata"
 
 className="
 max-h-[75vh]

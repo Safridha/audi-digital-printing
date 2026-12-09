@@ -28,6 +28,8 @@ export default function Footer() {
           <img
             src={logo}
             alt="2Audi Digital Printing"
+            loading="lazy"
+            decoding="async"
             className="
               h-20
               w-auto

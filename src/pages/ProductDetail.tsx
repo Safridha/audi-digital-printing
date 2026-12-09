@@ -1,5 +1,6 @@
 import { useParams, useNavigate } from "react-router-dom";
 import { products } from "../data/products";
+import { getProductOrderUrl } from "../utils/whatsapp";
 
 
 export default function ProductDetail(){
@@ -85,6 +86,8 @@ export default function ProductDetail(){
             <img
               src={product.image}
               alt={product.title}
+              fetchPriority="high"
+              decoding="async"
               className="
                 h-72
                 w-full
@@ -146,8 +149,9 @@ export default function ProductDetail(){
               className="
                 mt-6
                 grid
-                grid-cols-3
+                grid-cols-1
                 gap-3
+                sm:grid-cols-3
               "
             >
 
@@ -225,7 +229,7 @@ export default function ProductDetail(){
 
 
               <a
-                href={`https://wa.me/6282241823895?text=Halo 2Audi, saya ingin pesan ${product.title}`}
+                href={getProductOrderUrl(product)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="

@@ -27,7 +27,7 @@ export default function Navbar(){
     .filter(item =>
       item.title
         .toLowerCase()
-        .includes(search.toLowerCase())
+        .includes(search.trim().toLowerCase())
     )
     .slice(0,5);
 
@@ -151,6 +151,8 @@ xl:block
 >
 
 <input
+type="search"
+aria-label="Cari produk"
 value={search}
 onChange={(e)=>setSearch(e.target.value)}
 placeholder="Cari produk..."
@@ -212,6 +214,7 @@ hover:bg-blue-50
 >
 
 {item.title}
+<span className="ml-2 text-xs text-slate-500">{item.price}</span>
 
 </button>
 
@@ -220,6 +223,17 @@ hover:bg-blue-50
 
 </div>
 
+)
+}
+
+{
+search && result.length === 0 && (
+  <div
+    className="absolute top-12 left-0 w-56 rounded-xl border border-slate-100 bg-white p-3 text-sm text-slate-500 shadow-xl"
+    role="status"
+  >
+    Produk tidak ditemukan.
+  </div>
 )
 }
 
@@ -321,7 +335,7 @@ absolute
 top-20
 left-0
 w-full
-overflow-hidden
+overflow-y-auto
 bg-white
 border-b
 transition-all
@@ -330,8 +344,7 @@ lg:hidden
 
 ${
 openMenu
-?
-"max-h-[600px]"
+? "max-h-[85vh]"
 :
 "max-h-0"
 }
@@ -349,6 +362,8 @@ py-5
 
 
 <input
+type="search"
+aria-label="Cari produk"
 value={search}
 onChange={(e)=>setSearch(e.target.value)}
 placeholder="Cari produk..."
@@ -364,6 +379,15 @@ text-sm
 "
 />
 
+
+
+{
+search && result.length === 0 && (
+  <p className="mb-4 px-3 text-sm text-slate-500" role="status">
+    Produk tidak ditemukan.
+  </p>
+)
+}
 
 
 {
@@ -390,7 +414,8 @@ hover:bg-blue-50
 "
 >
 
-{item.title}
+<span className="block font-medium">{item.title}</span>
+<span className="block text-xs text-slate-500">{item.price}</span>
 
 </button>
 
