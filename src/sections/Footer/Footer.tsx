@@ -151,6 +151,15 @@ export default function Footer() {
               Sukoharjo, Jawa Tengah, Indonesia
             </p>
 
+            <a
+              href="https://share.google/7RsO12tM714y7sW9j"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block transition hover:text-white"
+            >
+              🗺️ Lihat lokasi di Google Maps
+            </a>
+
             <p>
               ⏰ Senin - Sabtu
               <br />
