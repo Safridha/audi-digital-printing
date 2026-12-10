@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
-import spanduk from "../assets/images/portfolio/spanduk.png";
-import xbanner from "../assets/images/portfolio/xbanner.png";
-import bendera from "../assets/images/portfolio/bendera.png";
+import spanduk from "../assets/images/portfolio/spanduk.webp";
+import xbanner from "../assets/images/portfolio/xbanner.webp";
+import bendera from "../assets/images/portfolio/bendera.webp";
 
 import prosesCetak1 from "../assets/video/portfolio/proses-cetak-1.mp4";
 import prosesCetak2 from "../assets/video/portfolio/proses-cetak-2.mp4";

@@ -1,13 +1,13 @@
-import umbulUmbul from "../assets/images/services/umbul-umbul.png";
-import bendera from "../assets/images/services/bendera.png";
-import spanduk from "../assets/images/services/spanduk.png";
-import mmt from "../assets/images/services/mmt.png";
-import mmtOutdoor from "../assets/images/services/mmt-outdoor.png";
-import xbanner from "../assets/images/services/xbanner.png";
-import rollBanner from "../assets/images/services/roll-banner.png";
-import stiker from "../assets/images/services/stiker.png";
-import lanyard from "../assets/images/services/lanyard.png";
-import idCard from "../assets/images/services/id-card.png";
+import umbulUmbul from "../assets/images/services/umbul-umbul.webp";
+import bendera from "../assets/images/services/bendera.webp";
+import spanduk from "../assets/images/services/spanduk.webp";
+import mmt from "../assets/images/services/mmt.webp";
+import mmtOutdoor from "../assets/images/services/mmt-outdoor.webp";
+import xbanner from "../assets/images/services/xbanner.webp";
+import rollBanner from "../assets/images/services/roll-banner.webp";
+import stiker from "../assets/images/services/stiker.webp";
+import lanyard from "../assets/images/services/lanyard.webp";
+import idCard from "../assets/images/services/id-card.webp";
 
 export const products = [
   {

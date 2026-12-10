@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import logo from "../../assets/images/logo/logo-2audi.png";
+import logo from "../../assets/images/logo/logo-2audi.webp";
 import { products } from "../../data/products";
 
 

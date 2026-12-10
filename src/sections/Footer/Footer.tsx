@@ -1,4 +1,4 @@
-import logo from "../../assets/images/logo/logo-2audi.png";
+import logo from "../../assets/images/logo/logo-2audi.webp";
 
 export default function Footer() {
   return (

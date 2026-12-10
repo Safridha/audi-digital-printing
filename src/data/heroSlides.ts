@@ -1,4 +1,4 @@
-import heroImage from "../assets/images/hero/hero-tampilan.png";
+import heroImage from "../assets/images/hero/hero-tampilan.webp";
 
 
 export const heroSlides = [

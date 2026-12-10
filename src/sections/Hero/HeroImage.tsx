@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import heroImage from "../../assets/images/hero/hero-tampilan.png";
+import heroImage from "../../assets/images/hero/hero-tampilan.webp";
 
 export default function HeroImage() {
   return (

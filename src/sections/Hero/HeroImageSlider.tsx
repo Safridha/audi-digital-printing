@@ -16,8 +16,8 @@ import "swiper/css/pagination";
 import "swiper/css/effect-fade";
 
 
-import heroImage from "../../assets/images/hero/hero-tampilan.png";
-import promo17 from "../../assets/images/hero/17-an.png";
+import heroImage from "../../assets/images/hero/hero-tampilan.webp";
+import promo17 from "../../assets/images/hero/17-an.webp";
 
 
 export default function HeroImageSlider(){

@@ -1,3 +1,4 @@
+import { lazy, Suspense } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/layout/Navbar";
@@ -9,8 +10,9 @@ import Advantages from "./sections/Advantages/Advantages";
 import Portfolio from "./pages/Portfolio";
 import OrderSteps from "./sections/OrderSteps/OrderSteps";
 
-import ProductDetail from "./pages/ProductDetail";
 import { MessageCircle } from "lucide-react";
+
+const ProductDetail = lazy(() => import("./pages/ProductDetail"));
 
 
 function Layout({ children }: { children: React.ReactNode }) {
@@ -76,7 +78,15 @@ export default function App() {
             <div className="pb-[calc(5rem+env(safe-area-inset-bottom))] md:pb-0">
               <Navbar />
               <main>
-                <ProductDetail />
+                <Suspense
+                  fallback={
+                    <div className="flex min-h-screen items-center justify-center text-sm text-slate-500">
+                      Memuat detail produk...
+                    </div>
+                  }
+                >
+                  <ProductDetail />
+                </Suspense>
               </main>
               <MobileWhatsAppCTA />
             </div>
