@@ -179,9 +179,18 @@ export default function ProductDetail(){
             <p
               className="
                 mt-4
+                inline-flex
+                max-w-full
+                rounded-xl
+                bg-blue-50
+                px-4
+                py-2
                 text-2xl
                 font-extrabold
-                text-blue-600
+                text-blue-700
+                ring-1
+                ring-blue-100
+                md:text-3xl
               "
             >
               {product.price}

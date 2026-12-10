@@ -95,14 +95,14 @@ mx-auto max-w-7xl px-5 sm:px-6
 {/* TITLE */}
 
 <div className="
-mb-6 text-center
+mb-8 text-center
 ">
 
 <h2 className="
-text-2xl font-extrabold text-slate-900 md:text-4xl
+text-2xl font-extrabold text-slate-900 md:text-3xl
 ">
 
-Portfolio
+Produk & Hasil Cetak
 
 <span className="text-blue-600">
 {" "}2Audi Digital
@@ -112,9 +112,9 @@ Portfolio
 
 
 <p className="
-mt-2 text-sm text-slate-600
+mx-auto mt-2 max-w-xl text-sm text-slate-600
 ">
-Lihat hasil cetak dan proses produksi kami.
+Temukan inspirasi hasil cetak untuk kebutuhan promosi dan acara Anda.
 </p>
 
 
@@ -127,7 +127,7 @@ Lihat hasil cetak dan proses produksi kami.
 {/* CARD */}
 
 <div className="
-mx-auto grid max-w-5xl grid-cols-2 gap-4
+mx-auto grid max-w-4xl grid-cols-1 gap-5 sm:grid-cols-2
 ">
 
 
@@ -144,9 +144,9 @@ setImageOpen(true);
 }}
 
 className="
-overflow-hidden rounded-2xl
-bg-white shadow-md
-hover:shadow-xl transition
+overflow-hidden rounded-xl
+bg-white shadow-sm ring-1 ring-slate-200
+transition hover:shadow-lg
 "
 
 >
@@ -161,7 +161,6 @@ alt="Contoh hasil cetak spanduk"
 
 className="
 aspect-video
-h-full
 w-full
 object-contain
 bg-slate-100

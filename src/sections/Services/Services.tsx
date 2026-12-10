@@ -274,11 +274,19 @@ export default function Services() {
 
                     <p
                       className="
-                        mt-1
+                        mt-2
+                        w-fit
+                        max-w-full
+                        rounded-lg
+                        bg-blue-50
+                        px-2.5
+                        py-1.5
                         text-xs
-                        font-bold
-                        text-blue-600
-                        sm:mt-2
+                        font-extrabold
+                        text-blue-700
+                        ring-1
+                        ring-blue-100
+                        sm:text-sm
                       "
                     >
                       {item.price}

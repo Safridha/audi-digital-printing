@@ -17,7 +17,7 @@ export default function Navbar(){
     ["Home","home"],
     ["Layanan","services"],
     ["Keunggulan","advantages"],
-    ["Portfolio","portfolio"],
+    ["Produk","portfolio"],
     ["Cara Order","order"],
     ["Kontak","contact"],
   ];
