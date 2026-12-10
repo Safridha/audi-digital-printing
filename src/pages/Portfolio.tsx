@@ -81,8 +81,8 @@ return(
 id="portfolio"
 className="
 relative overflow-hidden
-bg-gradient-to-b from-white via-blue-50/40 to-white
-py-10
+bg-gradient-to-b from-slate-50 via-blue-50 to-white
+py-12
 "
 >
 
@@ -127,7 +127,7 @@ Temukan inspirasi hasil cetak untuk kebutuhan promosi dan acara Anda.
 {/* CARD */}
 
 <div className="
-mx-auto grid max-w-4xl grid-cols-1 gap-5 sm:grid-cols-2
+mx-auto grid max-w-3xl grid-cols-1 gap-5 sm:grid-cols-2
 ">
 
 
@@ -170,13 +170,13 @@ bg-slate-100
 
 
 <div className="
-p-3 text-center
+p-4 text-left
 ">
 
 <p className="
-text-xs font-bold
+text-sm font-semibold text-slate-700
 ">
-KLIK UNTUK LIHAT HASIL CETAK
+Lihat contoh hasil cetak
 </p>
 
 </div>
@@ -203,16 +203,16 @@ setVideoOpen(true);
 }}
 
 className="
-overflow-hidden rounded-2xl
-bg-white shadow-md
-hover:shadow-xl transition
+overflow-hidden rounded-xl
+bg-white shadow-sm ring-1 ring-slate-200
+transition hover:shadow-lg
 "
 
 >
 
 
 <div className="
-relative aspect-video bg-black
+relative aspect-video overflow-hidden bg-slate-950
 ">
 
 
@@ -225,7 +225,7 @@ preload="none"
 poster={spanduk}
 
 className="
-h-full w-full object-cover
+absolute inset-0 h-full w-full object-cover
 "
 
 />
@@ -256,13 +256,13 @@ font-bold
 
 
 <div className="
-p-3 text-center
+p-4 text-left
 ">
 
 <p className="
-text-xs font-bold
+text-sm font-semibold text-slate-700
 ">
-KLIK UNTUK LIHAT PROSES PRODUKSI
+Lihat proses produksi
 </p>
 
 </div>
