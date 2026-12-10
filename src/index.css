@@ -1,5 +1,13 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url("./assets/fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+}
+
 :root {
   --color-primary: #2563eb;
   --color-dark: #111827;
@@ -19,7 +27,7 @@ body {
   max-width: 100%;
   overflow-x: hidden;
 
-  font-family: "Inter", sans-serif;
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
 
   background: var(--color-background);
   color: var(--color-text);
